@@ -1,0 +1,26 @@
+<environment>
+<parameter>
+<key>system</key>
+<value>Windows 10</value>
+</parameter>
+     <parameter>
+      <key>Python version</key>
+      <value>python 3.8.10</value>
+</parameter>
+<parameter>
+<key>allure version</key>
+<value>allure-pytest 2.12.0</value>
+</parameter>
+     <parameter>
+      <key>测试项目</key>
+      <value>开源电商商城系统平台</value>
+      </parameter>
+      <parameter>
+      <key>团队</key>
+      <value>XXXX</value>
+      </parameter>
+      <parameter>
+      <key>时间</key>
+      <value>XXXX</value>
+      </parameter>
+      </environment>
